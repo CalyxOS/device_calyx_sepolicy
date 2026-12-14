@@ -16,6 +16,24 @@
       "message": "this may be a duplicate of https://review.calyxos.org/c/CalyxOS/device_calyx_sepolicy/+/7536",
       "revId": "ee8fa1df2c775bd9cc58e30d569ec0db4a4aa1e8",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79d28bbf_9860cbbb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000003
+      },
+      "writtenOn": "2026-12-14T18:27:30Z",
+      "side": 1,
+      "message": "unresolve",
+      "parentUuid": "56d409e5_ec1ef1b8",
+      "revId": "ee8fa1df2c775bd9cc58e30d569ec0db4a4aa1e8",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
